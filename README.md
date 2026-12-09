@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Vishnu92695/Vishnu92695** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Vishnu Prasad M 👋
 
-Here are some ideas to get you started:
+### 🛡️ SOC Analyst | Cybersecurity Analyst | Threat Hunter | Blue Team Practitioner
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=24&pause=1000&color=00FFAA&center=true&vCenter=true&width=900&lines=Security+Operations+Center+(SOC)+Analyst;Threat+Hunting+Enthusiast;Incident+Response+Practitioner;SIEM+%26+Log+Management;Defender+of+Networks+and+Endpoints;Continuous+Cybersecurity+Learner" />
+
+</div>
+
+---
+
+## 🚀 About Me
+
+🔹 Passionate Cybersecurity Professional focused on Security Operations, Threat Detection, Incident Response, and Threat Hunting.
+
+🔹 Experienced in monitoring, analyzing, and responding to security events across enterprise environments.
+
+🔹 Strong understanding of threat landscapes, attack methodologies, and defensive security frameworks.
+
+🔹 Enthusiastic about identifying adversary behaviors using SIEM, EDR, threat intelligence platforms, and security analytics.
+
+🔹 Continuously improving skills in Detection Engineering, Incident Investigation, and Security Automation.
+
+---
+
+## 👨‍💻 Professional Focus
+
+```text
+🛡 Security Operations Center (SOC)
+🎯 Threat Hunting
+🚨 Incident Detection & Response
+🔍 Threat Intelligence
+📊 SIEM & Log Management
+🖥 Endpoint Security Monitoring
+🌐 Network Security Analysis
+⚡ Detection Engineering
+🔧 Rule Tuning & Optimization
+📈 Security Analytics
+```
+
+---
+
+## 🛠 Core Security
